@@ -1,8 +1,4 @@
 import streamlit as st
-st.title('주원이의 첫앱')
-st.write('반가워요 와주어서 감사해요')
-```python
-import streamlit as st
 
 # 페이지 설정
 st.set_page_config(
@@ -136,12 +132,3 @@ if st.button("🎁 포켓몬 추천받기!"):
 
 st.markdown("---")
 st.caption("⚡ MBTI × Pokémon Fun App 🐾")
-```
-
-`requirements.txt`
-
-```txt
-streamlit
-```
-
-배포용으로는 이 두 파일만 있으면 Streamlit Community Cloud에서 바로 실행됩니다. 🚀🐾⚡
